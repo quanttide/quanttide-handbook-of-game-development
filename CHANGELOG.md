@@ -13,3 +13,4 @@
 ### 新增
 
 - 仓库初始化：README、CHANGELOG 与许可
+- 新增反馈手册（`feedback/index.md`）：游戏社区反馈方案
